@@ -1,0 +1,5 @@
+scripts:
+  server : cd netflix_clone && uv run python manage.py runserver
+  create-superuser : cd netflix_clone && uv run python manage.py createsuperuser
+  migrate : cd netflix_clone && uv run python manage.py migrate
+  makemigrations : cd netflix_clone && uv run python manage.py makemigrations
